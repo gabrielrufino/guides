@@ -7,9 +7,9 @@
     "docs:preview": "vitepress preview ./src"
   },
   "devDependencies": {
-    "mermaid": "^11.15.0",
+    "mermaid": "^11.17.2",
     "vitepress": "^1.6.4",
-    "vitepress-plugin-llms": "^1.12.2",
+    "vitepress-plugin-llms": "^1.16.0",
     "vitepress-plugin-mermaid": "^2.0.17"
   },
   "version": "0.4.1"
